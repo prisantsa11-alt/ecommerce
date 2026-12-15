@@ -1,7 +1,7 @@
 <?php
 
 require __DIR__ . '/../vendor/autoload.php';
-
+require_once __DIR__ . '/../app/models/categorie.php';
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
 Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], function ($pdo) {

@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |ETU004664 | Documents et Gemini| Fait|875e76f04d83ee950a74695e015b34122c93d22f |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
 | 1 | Table `categorie`, menu issu de la base | | | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
@@ -65,45 +65,45 @@ Tout prompt envoyé à une IA (ChatGPT, Claude, Copilot, Gemini, etc.) est consi
 Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
-- **Date et heure :*2026-12-15*
-- **Auteur :** Antsaniaina Priscilla RANDRIANANDRASANA
-- **Outil et modèle :** Gemini
-- **Étape concernée :*Etape 0*
-- **Objectif visé :** Comprendre comment faire le header et le footer
-
-**Prompt envoyé :**
-
-```text
-ce qu'on fait avec le header et footer , que dois on faire exactement et où sans me donner le code
-
-```
-
-**Réponse de l'IA (résumé en 2 à 5 lignes) :**
-
-> ... Mettre le debut(de Doctype ... à la fin du bloc header) du code dans index.html dans le header.php dans partials
-celui de footer.php le code du bloc footer jusqu'à la fin de la page , mettre la fonction page dans route.php dans app/config et les routes concernants les headers et footer 
-
-**Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
-
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
-
-### Prompt n° 2
 
 - **Date et heure :**
-- **Auteur :**
-- **Outil et modèle :**
+- **Auteur :** Prénom NOM
+- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
 - **Étape concernée :**
 - **Objectif visé :**
 
 **Prompt envoyé :**
 
 ```text
+(coller ici le prompt complet)
 ```
 
-**Réponse de l'IA (résumé) :**
+**Réponse de l'IA (résumé en 2 à 5 lignes) :**
+
+> ...
+concernants les headers et footer 
+l'étudiant et raison :**
+- **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
+- **Fichier(s) et commit concernés :**
+- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+
+### Prompt n° 2
+
+- **Date et heure :*2026-12-15*
+- **Auteur :*RANDRIANIMANANA FANILO Marinah*
+- **Outil et modèle :*Claude*
+- **Étape concernée :*Etape 1*
+- **Objectif visé :*Faire l'etape 1*
+
+**Prompt envoyé :**
+
+```text
+je dois faire ce projet mais dans le todo.md on nous à demander de séparer les tache comme suite
+
+| 1 | Table `categorie`, menu issu de la base | | | | |
+
+c'est cette partie que je veut faire aide moi à faire ça d'abord
+```
 
 > ...
 

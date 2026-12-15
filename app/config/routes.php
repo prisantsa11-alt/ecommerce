@@ -1,15 +1,12 @@
 <?php
-Flight::render('partials/header', ['categories' => $cats], 'header'); 
-Flight::render('partials/footer', [], 'footer'); 
-Flight::render('home', [], 'contenu'); 
-Flight::render('layout', ['titre' => 'Accueil']); 
 
-function page(string $vue, array $donnees = [], string $titre = 'Accueil'): void
+require_once __DIR__ . '/../models/categorie.php';
+function page(string $vue, array $donnees = [], string $titre = 'Hexashop'): void
 {
-    $cats = []; // récupère ici les catégories pour le header si besoin
+    $cats = liste_categories(Flight::db());
 
-    Flight::render('partials/header', ['categories' => $cats], 'header');
-    Flight::render('partials/footer', [], 'footer');
+    Flight::render('partials/header', ['categories' => $cats, 'titre' => $titre], 'header');
+    Flight::render('partials/footer', ['categories' => $cats], 'footer');
     Flight::render($vue, $donnees, 'contenu');
     Flight::render('layout', ['titre' => $titre]);
 }

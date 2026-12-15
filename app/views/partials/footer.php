@@ -72,7 +72,7 @@
     <script src="/assets/js/imgfix.min.js"></script> 
     <script src="/assets/js/slick.js"></script> 
     <script src="/assets/js/lightbox.js"></script> 
-    <script src="/assets/js/isotope.js"></script> 
+    <script src="assets/js/isotope.js"></script> 
     
     <!-- Global Init -->
     <script src="/assets/js/custom.js"></script>
