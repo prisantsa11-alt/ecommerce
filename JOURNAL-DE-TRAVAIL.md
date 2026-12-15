@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |ETU004664 | Documents et Gemini| Fait|875e76f04d83ee950a74695e015b34122c93d22f |
 | 1 | Table `categorie`, menu issu de la base | | | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
@@ -65,22 +65,23 @@ Tout prompt envoyé à une IA (ChatGPT, Claude, Copilot, Gemini, etc.) est consi
 Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
-
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :*2026-12-15*
+- **Auteur :** Antsaniaina Priscilla RANDRIANANDRASANA
+- **Outil et modèle :** Gemini
+- **Étape concernée :*Etape 0*
+- **Objectif visé :** Comprendre comment faire le header et le footer
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+ce qu'on fait avec le header et footer , que dois on faire exactement et où sans me donner le code
+
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> ... Mettre le debut(de Doctype ... à la fin du bloc header) du code dans index.html dans le header.php dans partials
+celui de footer.php le code du bloc footer jusqu'à la fin de la page , mettre la fonction page dans route.php dans app/config et les routes concernants les headers et footer 
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 

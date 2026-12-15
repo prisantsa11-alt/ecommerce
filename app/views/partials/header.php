@@ -1,3 +1,5 @@
+<!DOCTYPE html>
+<html lang="en">
     <header class="header-area header-sticky">
         <div class="container">
             <div class="row">
@@ -5,7 +7,7 @@
                     <nav class="main-nav">
                         <!-- ***** Logo Start ***** -->
                         <a href="index.html" class="logo">
-                            <img src="assets/images/logo.png">
+                            <img src="/assets/images/logo.png">
                         </a>
                         <!-- ***** Logo End ***** -->
                         <!-- ***** Menu Start ***** -->
